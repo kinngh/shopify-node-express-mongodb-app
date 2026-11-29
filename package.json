@@ -1,6 +1,6 @@
 {
   "name": "shopify-express-boilerplate",
-  "version": "2026.10.24",
+  "version": "2026.11.29",
   "description": "Shopify Boilerplate Code written in React, Node, Express, MongoDB and GraphQL",
   "type": "module",
   "author": {
@@ -33,13 +33,13 @@
   },
   "dependencies": {
     "@shopify/polaris": "^13.9.5",
-    "@shopify/shopify-api": "^15.0.1",
+    "@shopify/shopify-api": "^15.1.2",
     "compression": "^1.8.2",
     "cors": "^2.8.6",
     "cryptr": "^6.4.0",
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.13.1",
     "raviger": "^5.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -48,11 +48,11 @@
   "devDependencies": {
     "@iarna/toml": "^2.2.5",
     "@shopify/polaris-types": "^2.0.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "concurrently": "^10.0.6",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
     "nodemon": "^3.1.14",
     "npm-check-updates": "^23.1.1",
-    "prettier": "^3.9.10",
-    "vite": "^8.3.5"
+    "prettier": "^3.10.1",
+    "vite": "^8.4.0"
   }
 }
